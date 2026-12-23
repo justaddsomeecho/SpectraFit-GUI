@@ -1,0 +1,5 @@
+numpy==2.4.1
+scipy==1.15.3
+spectrafit==1.4.2
+matplotlib==3.10.8
+Pillow==12.1.0
